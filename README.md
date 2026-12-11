@@ -1,124 +1,109 @@
-<p align="center">
-<!--   <a href="https://github.com/DenverCoder1/readme-typing-svg"> -->
-    <img src="https://readme-typing-svg.herokuapp.com?color=E22FE4&width=380&height=28&lines=Hi👋+I'm+Kenneth+Fernandes;Competitive+Programmer..;EX+Data+Science+Intern;1400+Contest+Rating....&center=true"></a>
-</p>
-    
-# 🖥️ Technical Skills: 
-<p align="left">
-  <a href="https://www.w3schools.com/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>
-  <a href="https://www.oracle.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/>
-  </a>
-  <a href="https://jquery.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original-wordmark.svg" alt="jquery" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://www.github.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/github/github-icon.svg" alt="github" width="40" height="40"/>
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-  </a>
-  <a href="https://angular.io/" target="_blank" rel="noreferrer">
-    <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/>
-  </a>
-  <a href="https://www.json.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/json/json-icon.svg" alt="json" width="40" height="40"/>
-  </a>
-  <a href="https://www.canva.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/canva/canva-icon.svg" alt="canva" width="40" height="40"/>
-  </a>
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg" alt="vscode" width="40" height="40"/>
-  </a>
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/>
-  </a>
-</p>
+<div align="center">
 
-- 🔭 I’m currently working on **RepoSmart**
+<img width="1200" height="300" alt="banner" src="https://github.com/user-attachments/assets/b9364ceb-0b67-4d0c-a72c-fcfb45d74711" />
 
-- 🌱 I’m currently learning **Data Science**
+<img width="1060" height="130" alt="title" src="https://github.com/user-attachments/assets/8daed63c-8c4a-49e3-9e00-afc3cb0c260d" />
 
-- 👯 I’m looking to collaborate on **Any Interesting Projects involving React**
+**COMPUTER ENGINEERING · DATA SCIENCE · WEB DEVELOPMENT · COMPETITIVE PROGRAMMING**
 
-- 🤝 I’m looking for help with **Data science processing for models**
+*"100% is not 100%, but more than 100% is 100%."*
 
-- 👨‍💻 All of my projects are available at [https://github.com/KennethJF23](https://github.com/KennethJF23?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GITHUB-KENNETHJF23-0a0c1c?style=flat-square&logo=github&labelColor=1b1d3a)](https://github.com/KennethJF23)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0a0c1c?style=flat-square&logo=linkedin&labelColor=1b1d3a)](https://www.linkedin.com/in/kenneth-fernandes-2b7b8b311/)
+[![Visitors](https://hits.sh/github.com/KennethJF23.svg?style=flat-square&label=VISITORS&color=0a0c1c&labelColor=1b1d3a)](https://github.com/KennethJF23)
 
-- 💬 Ask me about **C++,React,Java,Python,MySql,C,JS,Data Science**
+<img width="1060" height="30" alt="divider" src="https://github.com/user-attachments/assets/131e6909-1373-4416-b079-1b8b3d86e4e8" />
 
-- 📫 How to reach me **kennethfernandes113@gmail.com**
+![Status](https://img.shields.io/badge/STATUS-FOCUSING-0a0c1c?style=flat-square&labelColor=1b1d3a)
+![Class](https://img.shields.io/badge/CLASS-BUILDER-0a0c1c?style=flat-square&labelColor=1b1d3a)
+![Arena](https://img.shields.io/badge/ARENA-ROAD_×_PITCH_×_BOARD-0a0c1c?style=flat-square&labelColor=1b1d3a)
 
-- 📄 Know about my experiences [Work](https://www.linkedin.com/in/kenneth-fernandes-2b7b8b311/)
+</div>
 
-- ⚡ Fun fact **100% is not 100% but more than 100% is 100%**
+## I. The builder
 
+I'm a final-year Computer Engineering student at St. Francis Institute of Technology, Mumbai (2023–2027, CGPA 8.51). I like building things end to end: a frontend people actually use, an API behind it, and the data underneath. I've shipped full-stack projects at hackathons, interned on a PHP-to-NestJS migration, and solved 250+ DSA problems along the way.
 
+**Right now**
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kennethjf23&theme=radical&border=false&include_all_commits=true&count_private=true&layout=compact)
-![](https://github-readme-stats.vercel.app/api?username=kennethjf23&theme=radical&_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=kennethjf23&theme=radical&hide_border=false)
-<img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" alt="About Me GIF" width="180px">
-<br/>
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KennethJF23&theme=2077)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KennethJF23&theme=github_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KennethJF23&theme=tokyonight)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=KennethJF23&theme=2077)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KennethJF23&theme=2077&utcOffset=8)
+- Final year at SFIT, graduating in 2027
+- Learning data science, mostly data processing for models (happy to be pointed at good resources)
+- Looking to team up on React projects that are worth the time
 
-<!--START_SECTION:waka-->
+## II. The toolkit
 
-```text
-Python   3 hrs 58 mins    █████████████████████████   100.00 %
-```
-<!--END_SECTION:waka-->
-![views since 2023/06/14](https://visitor-badge-deno.deno.dev/KennethJF23.KennethJF23.svg)
-![snake gif](https://raw.githubusercontent.com/KennethJF23/KennethJF23/output/github-contribution-grid-snake.gif)
+<div align="center">
 
+<img src="https://skillicons.dev/icons?i=cpp,c,java,py,js,ts,react,nextjs,threejs,tailwind,nodejs,express,nestjs,mysql,mongodb,postgres,redis,git,docker,nginx,vercel&perline=11" alt="tech stack"/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/https://codepen.io/kennethjf23" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="https://codepen.io/kennethjf23" height="30" width="40" /></a>
-<a href="https://dev.to/https://dev.to/kennethjf23" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="https://dev.to/kennethjf23" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/kenneth-fernandes-2b7b8b311/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/kenneth-fernandes-2b7b8b311/" height="30" width="40" /></a>
-<a href="https://kaggle.com/https://www.kaggle.com/kennethfernandes23" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/kennethfernandes23" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/kenneth123444/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/kenneth123444/" height="30" width="40" /></a>
-</p>
+</div>
 
+**Languages:** C++, C, Java, Python, JavaScript, TypeScript
+**Frontend:** React.js, Next.js, Three.js, Tailwind CSS
+**Backend:** Node.js, Express.js, NestJS, REST APIs, JWT, OAuth 2.0, OIDC
+**Databases:** MySQL, MongoDB, Postgres, Oracle, Redis
+**Tools:** Git, Docker, Nginx, n8n, Vercel, Render, CI/CD
 
+## III. Field notes
 
+**Web Dev Intern · Osmos Multimedia Pvt Ltd** *(Jun – Aug 2026, hybrid)*
 
+- Migrated a legacy PHP application to a NestJS/TypeScript backend, with JWT authentication, role-based access control, paginated REST APIs and a TypeORM repository pattern. It cut duplicated authorization logic by 80% across 20+ modules.
+- Built event-driven email notifications, an 8-level approval workflow state machine and file handling pipelines, folding 30+ legacy scripts into modular NestJS services.
 
+**Web Developer Intern Trainee · VaultOfCodes** *(Jun – Jul 2025, remote)*
+
+- Built responsive web apps with client-side validation, added 3D components with Three.js and Spline, and cut manual steps in certificate verification.
+- Shipped a portfolio site that scores 95+ on Lighthouse across desktop and mobile.
+
+## IV. The workshop
+
+| Project | What it is | Built with |
+|---|---|---|
+| [**RepoSmart**](https://github.com/KennethJF23/RepoSmart) | Analyses GitHub repositories (100+ so far) and gives each a score, a short summary and a prioritised list of what to fix next. Includes malware and suspicious-repo scans over metadata, ZIP contents, dependency risks and project structure. Redis caching cut repeat analysis latency by 35%. | Next.js, Express, MongoDB, JWT, Google/GitHub OAuth, Redis |
+| [**GitGuard**](https://github.com/KennethJF23/GitGuard) | Repository security tool in the same spirit as RepoSmart, built for the **HackX finals** run by GDG. | JavaScript, client and server |
+| [**Harmony**](https://github.com/KennethJF23/harmony) | Brainwave audio therapy platform (delta to gamma) with ambient sound mixing, Pomodoro-style focus sessions, role-based dashboards for users and neuroscientists, session analytics, and an AI assistant that gives personalised recommendations and reports. Built at **MumbaiHacks 2025**, where it placed in the Top 100 teams. | Next.js, TypeScript, MongoDB, Google AI SDK, Zustand, Recharts, Framer Motion |
+| [**EcoSphere**](https://github.com/KennethJF23/EcoSphere3) | Built for the **GDG Hyderabad Agentathon** (agentic AI), where it qualified for Round 2. | TypeScript, separate frontend and backend |
+| [**Alumni Network (AlumniLoop)**](https://github.com/KennethJF23/Alumni_Network_Wildcatter) | AI-native alumni network built for an internship interview round. Give it one text or voice instruction like "find alumni of my college in Mumbai who are VPs or above" and AI agents find them, enrich their contact details, prepare invitations and grow a central alumni database. Invites are previewed before sending, and alumni who accept can invite others. | React 19, Vite, PWA, Node, Express, MongoDB, JWT, OpenRouter LLM, SerpAPI, Brevo/SMTP |
+| [**Fashion Design**](https://github.com/KennethJF23/FASHION-DESIGN) | 3D platform where you customise clothing. | React, Redux Toolkit, MySQL |
+
+## V. Trophies
+
+- Won ₹3,000 and placed in the Top 100 teams at **MumbaiHacks 2025** with Harmony (Brain Harmonics)
+- Qualified for Round 2 of the **Agentic AI Agentathon**, GDG Hyderabad
+- Reached the finals of **HackX**, organised by GDG
+- Merged frontend pull requests in open-source projects during **Social Winter of Code**
+- Completed the **J.P. Morgan Software Engineering Virtual Experience Program**
+- Solved **250+ DSA problems** on LeetCode and other platforms
+
+## VI. Off the clock
+
+**Road.** I cycle. It's where I clear my head after a long day at the screen.
+
+**Pitch.** Football, mostly for the team side of it. Good code is a team sport too.
+
+**Board.** Chess teaches the habit I use most in contests: think a few moves ahead before touching the keyboard.
+
+**Arcade.** Games, for fun and for the quiet satisfaction of finally beating a level.
+
+## VII. The scoreboard
+
+<table>
+<tr>
+<td width="50%"><img width="495" height="195" alt="match" src="https://github.com/user-attachments/assets/bcd0e21d-df3d-4899-8bf4-94feae8cc4b5" /></td>
+<td width="50%"><img width="495" height="195" alt="openings" src="https://github.com/user-attachments/assets/70ae219e-cede-42f2-9dfc-4d708587052f" /></td>
+</tr>
+<tr>
+<td width="50%"><img width="495" height="195" alt="bike" src="https://github.com/user-attachments/assets/77ca95ad-89e9-4b3c-a28b-194d8af905cd" /></td>
+<td width="50%"><img width="495" height="195" alt="arcade" src="https://github.com/user-attachments/assets/a767e0a5-0ddd-4255-bfe9-c13e4c265da6" /></td>
+</tr>
+</table>
+
+## VIII. Find me
+
+[![Email](https://img.shields.io/badge/EMAIL-kennethfernandes113@gmail.com-0a0c1c?style=flat-square&logo=gmail&labelColor=1b1d3a)](mailto:kennethfernandes113@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-kenneth123444-0a0c1c?style=flat-square&logo=leetcode&labelColor=1b1d3a)](https://leetcode.com/u/kenneth123444/)
+[![Kaggle](https://img.shields.io/badge/KAGGLE-kennethfernandes23-0a0c1c?style=flat-square&logo=kaggle&labelColor=1b1d3a)](https://www.kaggle.com/kennethfernandes23)
+[![Codolio](https://img.shields.io/badge/CODOLIO-KennethJF-0a0c1c?style=flat-square&labelColor=1b1d3a)](https://codolio.com/profile/KennethJF)
+[![Dev.to](https://img.shields.io/badge/DEV.TO-kennethjf23-0a0c1c?style=flat-square&logo=devdotto&labelColor=1b1d3a)](https://dev.to/kennethjf23)
+[![CodePen](https://img.shields.io/badge/CODEPEN-kennethjf23-0a0c1c?style=flat-square&logo=codepen&labelColor=1b1d3a)](https://codepen.io/kennethjf23)
