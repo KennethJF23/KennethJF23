@@ -99,6 +99,14 @@ I'm a final-year Computer Engineering student at St. Francis Institute of Techno
 </tr>
 </table>
 
+<div align="center">
+
+<img src="./assets/cards/calendar.svg" width="100%" alt="Season calendar"/>
+
+<img src="./assets/cards/form.svg" width="100%" alt="Form guide"/>
+
+</div>
+
 ## VIII. Find me
 
 [![Email](https://img.shields.io/badge/EMAIL-kennethfernandes113@gmail.com-0a0c1c?style=flat-square&logo=gmail&labelColor=1b1d3a)](mailto:kennethfernandes113@gmail.com)
