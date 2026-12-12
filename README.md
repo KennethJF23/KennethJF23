@@ -6,8 +6,6 @@
 
 **COMPUTER ENGINEERING · DATA SCIENCE · WEB DEVELOPMENT · COMPETITIVE PROGRAMMING**
 
-*"100% is not 100%, but more than 100% is 100%."*
-
 [![GitHub](https://img.shields.io/badge/GITHUB-KENNETHJF23-0a0c1c?style=flat-square&logo=github&labelColor=1b1d3a)](https://github.com/KennethJF23)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0a0c1c?style=flat-square&logo=linkedin&labelColor=1b1d3a)](https://www.linkedin.com/in/kenneth-fernandes-2b7b8b311/)
 [![Visitors](https://hits.sh/github.com/KennethJF23.svg?style=flat-square&label=VISITORS&color=0a0c1c&labelColor=1b1d3a)](https://github.com/KennethJF23)
