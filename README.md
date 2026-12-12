@@ -1,6 +1,7 @@
 <div align="center">
 
-<img width="1060" height="130" alt="title" src="https://github.com/user-attachments/assets/8daed63c-8c4a-49e3-9e00-afc3cb0c260d" />
+<img width="1060" height="130" alt="title" src="https://github.com/user-attachments/assets/1e5bf66d-5719-4ea8-8a88-8a2c69f7abb8" />
+
 
 **COMPUTER ENGINEERING · DATA SCIENCE · WEB DEVELOPMENT · COMPETITIVE PROGRAMMING**
 
