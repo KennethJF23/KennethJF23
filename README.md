@@ -26,7 +26,7 @@ I'm a final-year Computer Engineering student at St. Francis Institute of Techno
 
 - Final year at SFIT, graduating in 2027
 - Learning data science, mostly data processing for models (happy to be pointed at good resources)
-- Looking to team up on React projects that are worth the time
+- Looking to team up on Software projects that are worth the time
 
 ## II. The toolkit
 
