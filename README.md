@@ -1,7 +1,5 @@
 <div align="center">
 
-<img width="1200" height="300" alt="banner" src="https://github.com/user-attachments/assets/b9364ceb-0b67-4d0c-a72c-fcfb45d74711" />
-
 <img width="1060" height="130" alt="title" src="https://github.com/user-attachments/assets/8daed63c-8c4a-49e3-9e00-afc3cb0c260d" />
 
 **COMPUTER ENGINEERING · DATA SCIENCE · WEB DEVELOPMENT · COMPETITIVE PROGRAMMING**
@@ -16,6 +14,7 @@
 ![Class](https://img.shields.io/badge/CLASS-BUILDER-0a0c1c?style=flat-square&labelColor=1b1d3a)
 ![Arena](https://img.shields.io/badge/ARENA-ROAD_×_PITCH_×_BOARD-0a0c1c?style=flat-square&labelColor=1b1d3a)
 
+<img width="1200" height="300" alt="banner" src="https://github.com/user-attachments/assets/b9364ceb-0b67-4d0c-a72c-fcfb45d74711" />
 </div>
 
 ## I. The builder
