@@ -56,16 +56,66 @@ I'm a final-year Computer Engineering student at St. Francis Institute of Techno
 - Built responsive web apps with client-side validation, added 3D components with Three.js and Spline, and cut manual steps in certificate verification.
 - Shipped a portfolio site that scores 95+ on Lighthouse across desktop and mobile.
 
-## IV. The workshop
+## IV. The cartridge shelf
 
-| Project | What it is | Built with |
-|---|---|---|
-| [**RepoSmart**](https://github.com/KennethJF23/RepoSmart) | Analyses GitHub repositories (100+ so far) and gives each a score, a short summary and a prioritised list of what to fix next. Includes malware and suspicious-repo scans over metadata, ZIP contents, dependency risks and project structure. Redis caching cut repeat analysis latency by 35%. | Next.js, Express, MongoDB, JWT, Google/GitHub OAuth, Redis |
-| [**GitGuard**](https://github.com/KennethJF23/GitGuard) | Repository security tool in the same spirit as RepoSmart, built for the **HackX finals** run by GDG. | JavaScript, client and server |
-| [**Harmony**](https://github.com/KennethJF23/harmony) | Brainwave audio therapy platform (delta to gamma) with ambient sound mixing, Pomodoro-style focus sessions, role-based dashboards for users and neuroscientists, session analytics, and an AI assistant that gives personalised recommendations and reports. Built at **MumbaiHacks 2025**, where it placed in the Top 100 teams. | Next.js, TypeScript, MongoDB, Google AI SDK, Zustand, Recharts, Framer Motion |
-| [**EcoSphere**](https://github.com/KennethJF23/EcoSphere3) | Built for the **GDG Hyderabad Agentathon** (agentic AI), where it qualified for Round 2. | TypeScript, separate frontend and backend |
-| [**Alumni Network (AlumniLoop)**](https://github.com/KennethJF23/Alumni_Network_Wildcatter) | AI-native alumni network built for an internship interview round. Give it one text or voice instruction like "find alumni of my college in Mumbai who are VPs or above" and AI agents find them, enrich their contact details, prepare invitations and grow a central alumni database. Invites are previewed before sending, and alumni who accept can invite others. | React 19, Vite, PWA, Node, Express, MongoDB, JWT, OpenRouter LLM, SerpAPI, Brevo/SMTP |
-| [**Fashion Design**](https://github.com/KennethJF23/FASHION-DESIGN) | 3D platform where you customise clothing. | React, Redux Toolkit, MySQL |
+*Six cartridges from my shelf. Each panel opens its repository.*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/KennethJF23/RepoSmart"><img src="./assets/projects/reposmart.svg" alt="REPOSMART project panel"/></a><br/>
+<b>REPOSMART</b><br/>
+<i>Paste a repo. Get a roadmap.</i><br/>
+Analyses GitHub repositories (100+ so far) and gives each a score, a short summary and a prioritised list of what to fix next. Malware and suspicious-repo scans cover metadata, ZIP contents, dependency risks and project structure. Redis caching cut repeat analysis latency by 35%.<br/>
+<code>Next.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code> <code>OAuth</code> <code>Redis</code><br/>
+<a href="https://github.com/KennethJF23/RepoSmart">ENTER THE REPOSITORY ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/KennethJF23/GitGuard"><img src="./assets/projects/gitguard.svg" alt="GITGUARD project panel"/></a><br/>
+<b>GITGUARD</b><br/>
+<i>A second pair of eyes on every repository.</i><br/>
+Repository security tool in the same spirit as RepoSmart, built for the HackX finals run by GDG.<br/>
+<code>JavaScript</code><br/>
+<a href="https://github.com/KennethJF23/GitGuard">ENTER THE REPOSITORY ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/KennethJF23/harmony"><img src="./assets/projects/harmony.svg" alt="HARMONY project panel"/></a><br/>
+<b>HARMONY</b><br/>
+<i>Sound that helps you focus.</i><br/>
+Brainwave audio therapy (delta to gamma) with ambient sound mixing, Pomodoro-style focus sessions, role-based dashboards for users and neuroscientists, session analytics, and an AI assistant for recommendations and reports.<br/>
+<code>Next.js</code> <code>TypeScript</code> <code>MongoDB</code> <code>Google AI SDK</code> <code>Recharts</code><br/>
+<a href="https://github.com/KennethJF23/harmony">ENTER THE REPOSITORY ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/KennethJF23/EcoSphere3"><img src="./assets/projects/ecosphere.svg" alt="ECOSPHERE project panel"/></a><br/>
+<b>ECOSPHERE</b><br/>
+<i>Built for the agentic AI era.</i><br/>
+Built for the GDG Hyderabad Agentathon (agentic AI), where it qualified for Round 2. TypeScript frontend with its own backend service.<br/>
+<code>TypeScript</code><br/>
+<a href="https://github.com/KennethJF23/EcoSphere3">ENTER THE REPOSITORY ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/KennethJF23/Alumni_Network_Wildcatter"><img src="./assets/projects/alumniloop.svg" alt="ALUMNILOOP project panel"/></a><br/>
+<b>ALUMNILOOP</b><br/>
+<i>One instruction. A growing alumni network.</i><br/>
+AI-native alumni network. Type or speak a request like “find alumni of my college in Mumbai who are VPs or above”, and agents discover them, enrich contact details, prepare invitations and grow a central alumni database. Every invite is previewed first, and alumni who accept can invite others.<br/>
+<code>React 19</code> <code>Vite</code> <code>PWA</code> <code>Express</code> <code>MongoDB</code> <code>OpenRouter</code><br/>
+<a href="https://github.com/KennethJF23/Alumni_Network_Wildcatter">ENTER THE REPOSITORY ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/KennethJF23/FASHION-DESIGN"><img src="./assets/projects/fashion.svg" alt="FASHION DESIGN project panel"/></a><br/>
+<b>FASHION DESIGN</b><br/>
+<i>Design your outfit in 3D.</i><br/>
+3D platform where you customise clothing, with a React front end, Redux Toolkit for state and MySQL behind it.<br/>
+<code>React</code> <code>Redux Toolkit</code> <code>MySQL</code><br/>
+<a href="https://github.com/KennethJF23/FASHION-DESIGN">ENTER THE REPOSITORY ↗</a>
+</td>
+</tr>
+</table>
 
 ## V. Trophies
 
